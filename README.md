@@ -24,6 +24,7 @@ TGHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram cl
 - Unlocks local Telegram premium features for free.
 - Enables screenshot in private chats/groups/channels.
 - Copy and save media from private chats/groups/channels.
+- premium emoji status stay shown loccaly.
 - More features soon 😉.
 
 ## Requirements
