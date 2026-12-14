@@ -5,11 +5,7 @@
 # TGHσσƙʂ
 
 ![Downloads](https://img.shields.io/github/downloads/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit/total)
-![GitHub Stars](https://img.shields.io/github/stars/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)
-![GitHub Issues](https://img.shields.io/github/issues/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)
-[![GitHub Release](https://img.shields.io/github/v/release/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)](https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit/releases)
-[![GitHub Release Date](https://img.shields.io/github/release-date/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)](https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks/releases)
-[![Telegram](https://img.shields.io/badge/Telegram-Channel-blue.svg?logo=telegram)](https://t.me/TGramHooks)
+![GitHub Stars](https://img.shields.io/github/stars/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit) [![GitHub Release](https://img.shields.io/github/v/release/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)](https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit/releases)[![Telegram](https://img.shields.io/badge/Telegram-Channel-blue.svg?logo=telegram)](https://t.me/TGramHooks)
 
 An XPosed/LSPosed module to unlock premium features in multiple Telegram clients.
 
