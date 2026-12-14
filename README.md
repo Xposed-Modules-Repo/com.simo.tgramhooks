@@ -46,8 +46,8 @@ v2.0 - Changes:
 - Save media from restricted or private chats/groups/channels.
 - Screenshots everywhere.
 - Premium badge now fixed locally.
-- if module signature mismatch, uninstall old version.
-- u can report issues on my telegram: @syn74x_3rr
+- If module signature mismatch, uninstall old version.
+- U can report issues on my telegram: @syn74x_3rr
 
 ## Support
 
