@@ -11,7 +11,7 @@
 [![GitHub Release Date](https://img.shields.io/github/release-date/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)](https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks/releases)
 [![Telegram](https://img.shields.io/badge/Telegram-Channel-blue.svg?logo=telegram)](https://t.me/TGramHooks)
 
-TGHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram clients for free.
+TGHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram clients.
 
 </div>
 
@@ -21,10 +21,10 @@ TGHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram cl
 
 ## Features
 
-- Unlocks local Telegram premium features for free.
-- Enables screenshot in private chats/groups/channels.
-- Copy and save media from private chats/groups/channels.
-- premium emoji status stay shown loccaly.
+- Unlocks local Telegram Premium.
+- Enables screenshots everywhere.
+- Save media from private chats.
+- Premium emoji status stay shown loccaly.
 - More features soon 😉.
 
 ## Requirements
@@ -39,6 +39,16 @@ TGHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram cl
   <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.simo.tgramhooks/main/2.png" width="45%" />
 </div>
 
+## Latest update
+Changes:
+
+- Hooks now survive obfuscated code, which means that all clients supported (including third-party clients), will also survive updates.
+- Premium features locally enabled.
+- Save media from restricted or private chats/groups/channels.
+- Screenshots everywhere.
+- Premium badge now fixed locally.
+- if module signature mismatch, uninstall old version.
+- u can report issues on my telegram: @syn74x_3rr
 
 ## Support
 
