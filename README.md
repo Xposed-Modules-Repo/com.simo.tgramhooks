@@ -40,8 +40,7 @@ An XPosed/LSPosed module to unlock premium features in multiple Telegram clients
 </div>
 
 ## Latest update
-Changes:
-
+v2.0 - Changes:
 - Hooks now survive obfuscated code, which means that all clients supported (including third-party clients), will also survive updates.
 - Premium features locally enabled.
 - Save media from restricted or private chats/groups/channels.
