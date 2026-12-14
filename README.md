@@ -56,7 +56,7 @@ If you encounter any issues or have questions about TGɾαɱHσσƙʂ, join our 
 
 ## ⭐ Contributing
 
-Loved TGɾαɱHσσƙʂ? Consider starring the repo to support the project! Contributions are welcome. Please open a pull request or an issue to discuss proposed changes or additions.
+Loved TGHσσƙʂ? Consider starring the repo to support the project! Contributions are welcome. Please open a pull request or an issue to discuss proposed changes or additions.
 
 ---
 
