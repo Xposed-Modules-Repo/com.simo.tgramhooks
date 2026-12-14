@@ -2,7 +2,7 @@
   
 
 
-# TGɾαɱHσσƙʂ
+# TGHσσƙʂ
 
 ![Downloads](https://img.shields.io/github/downloads/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit/total)
 ![GitHub Stars](https://img.shields.io/github/stars/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)
@@ -11,7 +11,7 @@
 [![GitHub Release Date](https://img.shields.io/github/release-date/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit)](https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks/releases)
 [![Telegram](https://img.shields.io/badge/Telegram-Channel-blue.svg?logo=telegram)](https://t.me/TGramHooks)
 
-TGɾαɱHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram clients for free.
+TGHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram clients for free.
 
 </div>
 
@@ -19,27 +19,27 @@ TGɾαɱHσσƙʂ: An XPosed module to unlock premium features in multiple Teleg
 
 </div>
 
-## 🔥 Features
+## Features
 
 - Unlocks local Telegram premium features for free.
 - Enables screenshot in private chats/groups/channels.
 - Copy and save media from private chats/groups/channels.
 - More features soon 😉.
 
-## 📋 Requirements
+## Requirements
 
 - XPosed Framework running on device (LSposed).
 - Installed Telegram client.
 - For non-root users u can use VphoneGaga/VMos virtual machines with root/magisk options.
 
-## 📱 Screenshots
+## Screenshots
 <p float="left">
   <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.simo.tgramhooks/main/1.png" width="45%" />
   <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.simo.tgramhooks/main/2.png" width="45%" /> 
 </p>
 
 
-## 💬 Support
+## Support
 
 If you encounter any issues or have questions about TGɾαɱHσσƙʂ, join our [Telegram Channel](https://t.me/TGramHooks) or submit an issue on [GitHub](https://github.com/Xposed-Modules-Repo/com.simo.tgramhooks.HookInit/issues).
 
@@ -47,11 +47,7 @@ If you encounter any issues or have questions about TGɾαɱHσσƙʂ, join our 
 
 Loved TGɾαɱHσσƙʂ? Consider starring the repo to support the project! Contributions are welcome. Please open a pull request or an issue to discuss proposed changes or additions.
 
-## 📝 License
-
-TGɾαɱHσσƙʂ is released under the MIT License. See the `LICENSE` file for further details.
-
 ---
 
-🛠️ Made with fun by Simo 🇲🇦
+Made with fun by Simo
 
