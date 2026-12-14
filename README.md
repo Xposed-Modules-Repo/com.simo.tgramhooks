@@ -34,7 +34,7 @@ TGHσσƙʂ: An XPosed module to unlock premium features in multiple Telegram cl
 - For non-root users u can use VphoneGaga/VMos virtual machines with root/magisk options.
 
 ## Screenshots
-<p float="left">
+<p float="center">
   <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.simo.tgramhooks/main/1.png" width="45%" />
   <img src="https://raw.githubusercontent.com/Xposed-Modules-Repo/com.simo.tgramhooks/main/2.png" width="45%" /> 
 </p>
